@@ -14,5 +14,5 @@ Evaluate your current skill set and determine if it aligns with the needs of the
 **Project goals**: Research the objectives and mission of the working group to ensure that they align with your own values and interests. This will help you stay motivated throughout your involvement in the project and contribute more meaningfully to its success. <br>
 **Reputation and credibility**: Consider how participating in this particular open-source community may impact your professional reputation and future opportunities. Engaging with a reputable, well-established project can enhance your skills and credentials while providing valuable networking opportunities. Conversely, associating yourself with a less-reputable or controversial project could have negative consequences for your career.
 
-## what needs to be done?
+## What needs to be done?
 Participate in discussion in Issues and PRs, come to syncup sessions, promote your project.
