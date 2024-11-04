@@ -44,4 +44,4 @@ http://escrow.joinplank.com:3000/
 Video introduction:
 https://youtu.be/UzdabJ5XpIo
 
-Raised by Ben Hart in [#22](https://github.com/input-output-hk/Developer-Experience-working-group/issues/22)
+Ben Hart in [#22](https://github.com/input-output-hk/Developer-Experience-working-group/issues/22)
